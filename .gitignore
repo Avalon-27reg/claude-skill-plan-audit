@@ -1,0 +1,9 @@
+# Бэкапы планов, которые скилл создаёт во время работы
+*.bak-*
+
+# OS / editor мусор
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
