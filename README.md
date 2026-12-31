@@ -1,3 +1,9 @@
+> **Archived / Перенесено в ShipSense:** This standalone skill repository has been superseded by **[ShipSense](https://github.com/Avalon-27reg/shipsense)** (`npx --yes skills add Avalon-27reg/shipsense` / `npx shipsense init`), which includes the latest multi-model audited version of this skill in English and Russian.
+>
+> Этот отдельный репозиторий скилла вошёл в состав флагманского тулкита **[ShipSense](https://github.com/Avalon-27reg/shipsense)** (`npx --yes skills add Avalon-27reg/shipsense` / `npx shipsense init`), где поддерживается актуальная двуязычная (`EN + RU`) версия.
+
+---
+
 # plan-audit — скилл аудита технических планов для Claude Code
 
 > Берёт готовый, но не вылизанный технический план и доводит его до состояния «можно отдать на исполнение отдельному агенту» — силами нескольких под-агентов, с самопроверкой и автономным внесением правок прямо в файл.
